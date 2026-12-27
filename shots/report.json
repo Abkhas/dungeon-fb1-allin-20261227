@@ -1,0 +1,174 @@
+[
+  {
+    "name": "1-cover.jpg",
+    "shot": "cover",
+    "bytes": 87377,
+    "quality": 90,
+    "state": {
+      "floor": 4,
+      "room": 1,
+      "kind": "room",
+      "screen": "pose",
+      "hp": 74,
+      "years": 27,
+      "oil": 71,
+      "radius": 3.6,
+      "kills": 41,
+      "relics": 6,
+      "boss": 0,
+      "shader": true,
+      "at": [
+        8.5,
+        13.6
+      ],
+      "view": {
+        "scale": 1,
+        "x": 0,
+        "y": 0,
+        "dpr": 1
+      },
+      "light": {
+        "px": 8.5,
+        "py": 13.6,
+        "ox": 87,
+        "oy": 92,
+        "scale": 50,
+        "flat": 0.62,
+        "r": 3.6069280520576634,
+        "arc": 2.2
+      }
+    },
+    "errors": [],
+    "requests": 21,
+    "external": []
+  },
+  {
+    "name": "2-system.jpg",
+    "shot": "system",
+    "bytes": 92821,
+    "quality": 90,
+    "state": {
+      "floor": 5,
+      "room": 1,
+      "kind": "vault",
+      "screen": "pose",
+      "hp": 88,
+      "years": 44,
+      "oil": 84,
+      "radius": 3.9,
+      "kills": 63,
+      "relics": 8,
+      "boss": 0,
+      "shader": true,
+      "at": [
+        8.2,
+        10.4
+      ],
+      "view": {
+        "scale": 1,
+        "x": 0,
+        "y": 0,
+        "dpr": 1
+      },
+      "light": {
+        "px": 8.2,
+        "py": 10.4,
+        "ox": 87,
+        "oy": 92,
+        "scale": 50,
+        "flat": 0.62,
+        "r": 3.882369802341105,
+        "arc": 0.42
+      }
+    },
+    "errors": [],
+    "requests": 21,
+    "external": []
+  },
+  {
+    "name": "3-deep.jpg",
+    "shot": "deep",
+    "bytes": 91954,
+    "quality": 90,
+    "state": {
+      "floor": 9,
+      "room": 1,
+      "kind": "room",
+      "screen": "pose",
+      "hp": 23,
+      "years": 17,
+      "oil": 48,
+      "radius": 3.1,
+      "kills": 214,
+      "relics": 9,
+      "boss": 0,
+      "shader": true,
+      "at": [
+        9.1,
+        10.8
+      ],
+      "view": {
+        "scale": 1,
+        "x": 0,
+        "y": 0,
+        "dpr": 1
+      },
+      "light": {
+        "px": 9.1,
+        "py": 10.8,
+        "ox": 87,
+        "oy": 92,
+        "scale": 50,
+        "flat": 0.62,
+        "r": 3.066668949373689,
+        "arc": 0.3
+      }
+    },
+    "errors": [],
+    "requests": 21,
+    "external": []
+  },
+  {
+    "name": "4-boss.jpg",
+    "shot": "boss",
+    "bytes": 94458,
+    "quality": 90,
+    "state": {
+      "floor": 12,
+      "room": 2,
+      "kind": "boss",
+      "screen": "pose",
+      "hp": 18,
+      "years": 9,
+      "oil": 46,
+      "radius": 3,
+      "kills": 318,
+      "relics": 9,
+      "boss": 540,
+      "shader": true,
+      "at": [
+        8.5,
+        10.6
+      ],
+      "view": {
+        "scale": 1,
+        "x": 0,
+        "y": 0,
+        "dpr": 1
+      },
+      "light": {
+        "px": 8.5,
+        "py": 10.6,
+        "ox": 87,
+        "oy": 92,
+        "scale": 50,
+        "flat": 0.62,
+        "r": 3.01545321801435,
+        "arc": 0.62
+      }
+    },
+    "errors": [],
+    "requests": 21,
+    "external": []
+  }
+]
