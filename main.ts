@@ -5,7 +5,7 @@
 // judge reads, with the vendored make.fun library.
 //
 // The game: a top-down dungeon crawler where the lantern's light is the hero's weapon range, the
-// floor's memory and the dark's price. Twelve floors, priced doors, 24 monsters, 36 relics in four
+// floor's memory and the dark's price. Twelve floors, priced doors, 24 monsters, 49 relics in four
 // slots, three bosses; the scene is a 2D canvas under a hand-written WebGL2 post-pass, the sound is
 // procedural WebAudio, and the four screenshots in screenshots/ are real renders of game/index.html.
 //
