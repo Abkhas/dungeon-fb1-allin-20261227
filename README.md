@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/best-dungeon-crawler-game-20261226-1200/Abkhas/dungeon-fb1-allin-20261227/rank.svg)](https://make.fun/bounty/best-dungeon-crawler-game-20261226-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-dungeon-crawler-game-20261226-1200)
 [![reward](https://make.fun/badge/best-dungeon-crawler-game-20261226-1200/Abkhas/dungeon-fb1-allin-20261227/reward.svg)](https://make.fun/bounty/best-dungeon-crawler-game-20261226-1200?utm_source=github&utm_medium=readme&utm_campaign=best-dungeon-crawler-game-20261226-1200)
 
-**LANTERN DEBT**: a top-down dungeon crawler where the lantern's light is your weapon range, your map memory and your life. Every door is priced in oil or in years, and the dark heals what you leave behind. Twelve floors, 96 rooms, 24 monsters, 36 relics in four slots, and three named bosses that each steal your light in their own way.
+**LANTERN DEBT**: a top-down dungeon crawler where the lantern's light is your weapon range, your map memory and your life. Every door is priced in oil or in years, and the dark heals what you leave behind. Twelve floors, 96 rooms, 24 monsters, 49 relics in four slots, and three named bosses that each steal your light in their own way.
 
 ## Run it
 
@@ -36,7 +36,7 @@ No build step and no network request: `game/index.html` is static, its ES module
 - `game/src/floor.js` — the generator: eight rooms a floor, priced doors, traps, loot.
 - `game/src/light.js` — the light: radius from the oil, the cone, the darkness mask.
 - `game/src/combat.js`, `ai.js`, `bosses.js` — the swing, the monsters' light response, the three bosses.
-- `game/src/relics.js`, `player.js` — 36 relics in four slots, merged into the numbers a fight reads.
+- `game/src/relics.js`, `player.js` — 49 relics in four slots, merged into the numbers a fight reads.
 - `game/src/render.js`, `shader.js` — the room as a shallow set, the WebGL grade (split-tone, S-curve, vignette, godrays, bloom, grain).
 - `game/src/hud.js`, `input.js`, `audio.js`, `effects.js`, `shots.js` — the panels, the keys, procedural WebAudio, the fight's sparks, the four staged scenes.
 - `main.ts` — hands `game/` and `screenshots/` to `/output` with the dossier the judge reads.
